@@ -1,0 +1,5 @@
+# robots.txt for paperdev.ink (https://paperdev.ink/)
+User-agent: *
+Allow: /
+
+Sitemap: https://paperdev.ink/sitemap.xml
