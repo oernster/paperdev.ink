@@ -1,7 +1,7 @@
 # paperdev.ink
 
 The home page of my apps for the reMarkable Paper Pro, at
-[paperdev.ink](https://paperdev.ink/): [Inkquirer](https://ernster.dev/Inkquirer/), [InkBoard](https://ernster.dev/InkBoard/), [CurioVault](https://ernster.dev/CurioVault/), [InkEpoch](https://ernster.dev/InkEpoch/) and
+[paperdev.ink](https://paperdev.ink/): [Inkquirer](https://ernster.dev/Inkquirer/), [InkBoard](https://ernster.dev/InkBoard/), [CurioVault](https://ernster.dev/CurioVault/), [InkEpoch](https://ernster.dev/InkEpoch/), [InkCosmos](https://ernster.dev/InkCosmos/) and
 [WildFolio](https://ernster.dev/WildFolio/). It shows what each one is and links to its site.
 
 **Not for:** the apps themselves. Each has a repository and a site of its own.
