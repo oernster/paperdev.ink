@@ -59,7 +59,7 @@ body > nav {
 .nav-brand { display: flex; align-items: center; gap: 0.7rem; text-decoration: none; flex-shrink: 0; white-space: nowrap; }
 .nav-brand img { width: 34px; height: 34px; }
 .nav-brand span { font-size: 1.3rem; font-weight: 700; letter-spacing: -0.01em; color: var(--accent-text); }
-.nav-right { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 1.75rem; }
+.nav-right { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 1.25rem; }
 .nav-right a.nav-link { color: var(--text-2); text-decoration: none; font-size: 0.875rem; font-weight: 500; white-space: nowrap; transition: color 0.18s; }
 .nav-right a.nav-link:hover { color: var(--ink); }
 .gh-mark { vertical-align: -0.15em; margin-right: 0.4em; }
