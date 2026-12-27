@@ -14,8 +14,8 @@
   /* The page is not the theme's white: pure white across a whole browser
      window glared. It takes the tone of e-ink paper instead, with cards a
      step lighter; the screenshots keep their white, as the tablet does. */
-  --page:      #dddbd5;
-  --page-rgb:  221, 219, 213;
+  --page:      #c2bfb6;
+  --page-rgb:  194, 191, 182;
   --card:      #e9e7e2;
   --text-2:    rgba(var(--ink-rgb), 0.74);
   --text-3:    rgba(var(--ink-rgb), 0.6);
