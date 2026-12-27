@@ -254,8 +254,8 @@ footer { border-top: 1px solid var(--line); padding: 3rem 2rem; }
 .d1 { animation-delay: 0.08s; }
 .d2 { animation-delay: 0.18s; }
 .d3 { animation-delay: 0.28s; }
-/* Seven app names need this much; the cards and the foot name them all. */
-@media (max-width: 1239px) { .nav-right .nav-link { display: none; } }
+/* The app names need this much for one line; the cards and the foot name them all. */
+@media (max-width: 1339px) { .nav-right .nav-link { display: none; } }
 @media (prefers-reduced-motion: reduce) { .fade { animation: none; } html { scroll-behavior: auto; } }
 
 /* What's New. */
