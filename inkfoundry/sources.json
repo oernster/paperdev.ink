@@ -17,6 +17,7 @@
   ],
   "apps": [
     {"id": "inkquirer", "repository": "oernster/Inkquirer", "line": "A newspaper"},
+    {"id": "inkboard", "repository": "oernster/InkBoard", "line": "A dashboard", "needsPlace": true},
     {"id": "curiovault", "repository": "oernster/CurioVault", "line": "An illustrated encyclopaedia"},
     {"id": "inkepoch", "repository": "oernster/InkEpoch", "line": "A historical atlas"},
     {"id": "inkcosmos", "repository": "oernster/InkCosmos", "line": "A tour of the universe"},
