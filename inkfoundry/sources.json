@@ -1,0 +1,33 @@
+{
+  "inkFoundry": "oernster/InkFoundry",
+  "preparation": [
+    {
+      "software": ["3.29"],
+      "xovi": {
+        "url": "https://github.com/asivery/rm-xovi-extensions/releases/download/v19-23052026/xovi-aarch64.tar.gz",
+        "sha256": "32d64d1262ddc984e3235c7d0340a398fe6d5b3efa6a979865f5977b32630d27",
+        "size": 6163890
+      },
+      "appLoad": {
+        "url": "https://github.com/asivery/rm-appload/releases/download/v0.6.0/appload-aarch64.tar.gz",
+        "sha256": "2e7912d15df910631dab847ea5d344081ad75c02a46aaac78bdf731accc53a1f",
+        "size": 4405410
+      }
+    }
+  ],
+  "apps": [
+    {"id": "inkquirer", "repository": "oernster/Inkquirer", "line": "A newspaper"},
+    {"id": "curiovault", "repository": "oernster/CurioVault", "line": "An illustrated encyclopaedia"},
+    {"id": "inkepoch", "repository": "oernster/InkEpoch", "line": "A historical atlas"},
+    {"id": "inkcosmos", "repository": "oernster/InkCosmos", "line": "A tour of the universe"},
+    {"id": "inkmatter", "repository": "oernster/InkMatter", "line": "A handbook of matter"},
+    {"id": "inkgem", "repository": "oernster/InkGem", "line": "A cabinet of gemstones"},
+    {"id": "inkfromage", "repository": "oernster/InkFromage", "line": "A cheese lover's companion"},
+    {"id": "chronarium", "repository": "oernster/Chronarium", "line": "A museum of timekeeping"},
+    {"id": "scribarium", "repository": "oernster/Scribarium", "line": "The story of writing instruments"},
+    {"id": "luminarium", "repository": "oernster/Luminarium", "line": "A gallery of light"},
+    {"id": "anatomica", "repository": "oernster/Anatomica", "line": "A portrait of the human body"},
+    {"id": "inkbrew", "repository": "oernster/InkBrew", "line": "A companion to coffee"},
+    {"id": "wildfolio", "repository": "oernster/WildFolio", "line": "A nature field guide"}
+  ]
+}
