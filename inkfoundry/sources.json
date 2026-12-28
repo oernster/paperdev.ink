@@ -28,6 +28,8 @@
     {"id": "luminarium", "repository": "oernster/Luminarium", "line": "A gallery of light"},
     {"id": "anatomica", "repository": "oernster/Anatomica", "line": "A portrait of the human body"},
     {"id": "inkbrew", "repository": "oernster/InkBrew", "line": "A companion to coffee"},
+    {"id": "inkcacao", "repository": "oernster/InkCacao", "line": "A journey through chocolate"},
+    {"id": "inkfudge", "repository": "oernster/InkFudge", "line": "A primer on confectionery"},
     {"id": "wildfolio", "repository": "oernster/WildFolio", "line": "A nature field guide"}
   ]
 }
