@@ -1,8 +1,21 @@
 # paperdev.ink
 
 The home page of my apps for the reMarkable Paper Pro, at
-[paperdev.ink](https://paperdev.ink/): [Inkquirer](https://ernster.dev/Inkquirer/), [InkBoard](https://ernster.dev/InkBoard/), [CurioVault](https://ernster.dev/CurioVault/), [InkEpoch](https://ernster.dev/InkEpoch/), [InkCosmos](https://ernster.dev/InkCosmos/), [InkMatter](https://ernster.dev/InkMatter/), [InkGem](https://ernster.dev/InkGem/), [InkFromage](https://ernster.dev/InkFromage/), [Chronarium](https://ernster.dev/Chronarium/),
-[Scribarium](https://ernster.dev/Scribarium/), [Luminarium](https://ernster.dev/Luminarium/), [Anatomica](https://ernster.dev/Anatomica/), [InkBrew](https://ernster.dev/InkBrew/), [InkCacao](https://ernster.dev/InkCacao/), [InkFudge](https://ernster.dev/InkFudge/) and
+[paperdev.ink](https://paperdev.ink/): [Anatomica](https://ernster.dev/Anatomica/),
+[Chronarium](https://ernster.dev/Chronarium/),
+[CurioVault](https://ernster.dev/CurioVault/),
+[InkBoard](https://ernster.dev/InkBoard/),
+[InkBrew](https://ernster.dev/InkBrew/),
+[InkCacao](https://ernster.dev/InkCacao/),
+[InkCosmos](https://ernster.dev/InkCosmos/),
+[InkEpoch](https://ernster.dev/InkEpoch/),
+[InkFromage](https://ernster.dev/InkFromage/),
+[InkFudge](https://ernster.dev/InkFudge/),
+[InkGem](https://ernster.dev/InkGem/),
+[InkMatter](https://ernster.dev/InkMatter/),
+[Inkquirer](https://ernster.dev/Inkquirer/),
+[Luminarium](https://ernster.dev/Luminarium/),
+[Scribarium](https://ernster.dev/Scribarium/) and
 [WildFolio](https://ernster.dev/WildFolio/). It shows what each one is and links to its site.
 
 It also serves the list of apps that [InkFoundry](https://ernster.dev/InkFoundry/), the installer, reads:
@@ -18,7 +31,7 @@ InkFoundry repository beside this one:
 go run ./cmd/catalogue -sources ../paperdev.ink/inkfoundry/sources.json -out ../paperdev.ink/docs/inkfoundry/catalogue.json
 ```
 
-`inkfoundry/sources.json` names the repositories, their order, one line about each app and the tested files of
+`inkfoundry/sources.json` names the repositories, one line about each app and the tested files of
 xovi and AppLoad.
 
 **Not for:** the apps themselves. Each has a repository and a site of its own.

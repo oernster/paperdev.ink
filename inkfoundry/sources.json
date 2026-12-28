@@ -16,21 +16,21 @@
     }
   ],
   "apps": [
-    {"id": "inkquirer", "repository": "oernster/Inkquirer", "line": "A newspaper"},
-    {"id": "inkboard", "repository": "oernster/InkBoard", "line": "A dashboard", "needsPlace": true},
-    {"id": "curiovault", "repository": "oernster/CurioVault", "line": "An illustrated encyclopaedia"},
-    {"id": "inkepoch", "repository": "oernster/InkEpoch", "line": "A historical atlas"},
-    {"id": "inkcosmos", "repository": "oernster/InkCosmos", "line": "A tour of the universe"},
-    {"id": "inkmatter", "repository": "oernster/InkMatter", "line": "A handbook of matter"},
-    {"id": "inkgem", "repository": "oernster/InkGem", "line": "A cabinet of gemstones"},
-    {"id": "inkfromage", "repository": "oernster/InkFromage", "line": "A cheese lover's companion"},
-    {"id": "chronarium", "repository": "oernster/Chronarium", "line": "A museum of timekeeping"},
-    {"id": "scribarium", "repository": "oernster/Scribarium", "line": "The story of writing instruments"},
-    {"id": "luminarium", "repository": "oernster/Luminarium", "line": "A gallery of light"},
     {"id": "anatomica", "repository": "oernster/Anatomica", "line": "A portrait of the human body"},
+    {"id": "chronarium", "repository": "oernster/Chronarium", "line": "A museum of timekeeping"},
+    {"id": "curiovault", "repository": "oernster/CurioVault", "line": "An illustrated encyclopaedia"},
+    {"id": "inkboard", "repository": "oernster/InkBoard", "line": "A dashboard", "needsPlace": true},
     {"id": "inkbrew", "repository": "oernster/InkBrew", "line": "A companion to coffee"},
     {"id": "inkcacao", "repository": "oernster/InkCacao", "line": "A journey through chocolate"},
+    {"id": "inkcosmos", "repository": "oernster/InkCosmos", "line": "A tour of the universe"},
+    {"id": "inkepoch", "repository": "oernster/InkEpoch", "line": "A historical atlas"},
+    {"id": "inkfromage", "repository": "oernster/InkFromage", "line": "A cheese lover's companion"},
     {"id": "inkfudge", "repository": "oernster/InkFudge", "line": "A primer on confectionery"},
+    {"id": "inkgem", "repository": "oernster/InkGem", "line": "A cabinet of gemstones"},
+    {"id": "inkmatter", "repository": "oernster/InkMatter", "line": "A handbook of matter"},
+    {"id": "inkquirer", "repository": "oernster/Inkquirer", "line": "A newspaper"},
+    {"id": "luminarium", "repository": "oernster/Luminarium", "line": "A gallery of light"},
+    {"id": "scribarium", "repository": "oernster/Scribarium", "line": "The story of writing instruments"},
     {"id": "wildfolio", "repository": "oernster/WildFolio", "line": "A nature field guide"}
   ]
 }
