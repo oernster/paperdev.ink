@@ -9,6 +9,7 @@ The home page of my apps for the reMarkable Paper Pro, at
 [InkCacao](https://ernster.dev/InkCacao/),
 [InkCosmos](https://ernster.dev/InkCosmos/),
 [InkEpoch](https://ernster.dev/InkEpoch/),
+[InkFour](https://ernster.dev/InkFour/),
 [InkFromage](https://ernster.dev/InkFromage/),
 [InkFudge](https://ernster.dev/InkFudge/),
 [InkGem](https://ernster.dev/InkGem/),
