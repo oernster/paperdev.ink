@@ -241,6 +241,13 @@ footer { border-top: 1px solid var(--line); padding: 3rem 2rem; }
 /* The list of apps: icon beside name and tagline, what it does beneath; the whole card is the link. */
 .apps { max-width: var(--wide); margin: 0 auto; padding: 1rem 2rem var(--section-gap); }
 .apps-title { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 1rem; }
+.apps-jump { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.75rem; }
+.apps-jump a { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 0.45rem 1rem; font-size: 0.95rem; font-weight: 500; color: inherit; text-decoration: none; }
+.apps-jump a:hover { border-color: var(--line-2); }
+.apps-jump a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.apps-group { scroll-margin-top: 5.5rem; }
+.apps-group + .apps-group { margin-top: 2.75rem; }
+.apps-group-title { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 0.9rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--line-2); }
 .apps-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; }
 .app {
   display: grid;

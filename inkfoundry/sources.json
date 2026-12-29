@@ -24,6 +24,7 @@
     {"id": "inkcacao", "repository": "oernster/InkCacao", "line": "A journey through chocolate"},
     {"id": "inkcosmos", "repository": "oernster/InkCosmos", "line": "A tour of the universe"},
     {"id": "inkepoch", "repository": "oernster/InkEpoch", "line": "A historical atlas"},
+    {"id": "inkfour", "repository": "oernster/InkFour", "line": "A four in a row companion"},
     {"id": "inkfromage", "repository": "oernster/InkFromage", "line": "A cheese lover's companion"},
     {"id": "inkfudge", "repository": "oernster/InkFudge", "line": "A primer on confectionery"},
     {"id": "inkgem", "repository": "oernster/InkGem", "line": "A cabinet of gemstones"},
