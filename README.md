@@ -4,7 +4,9 @@ The home page of my apps for the reMarkable Paper Pro, at
 [paperdev.ink](https://paperdev.ink/): [Anatomica](https://ernster.dev/Anatomica/),
 [Chronarium](https://ernster.dev/Chronarium/),
 [CurioVault](https://ernster.dev/CurioVault/),
+[Infusica](https://ernster.dev/Infusica/),
 [InkBoard](https://ernster.dev/InkBoard/),
+[InkBread](https://ernster.dev/InkBread/),
 [InkBrew](https://ernster.dev/InkBrew/),
 [InkCacao](https://ernster.dev/InkCacao/),
 [InkCosmos](https://ernster.dev/InkCosmos/),
@@ -17,8 +19,10 @@ The home page of my apps for the reMarkable Paper Pro, at
 [InkGammon](https://ernster.dev/InkGammon/),
 [InkGem](https://ernster.dev/InkGem/),
 [InkGo](https://ernster.dev/InkGo/),
+[InkKernel](https://ernster.dev/InkKernel/),
 [InkMatter](https://ernster.dev/InkMatter/),
 [Inkquirer](https://ernster.dev/Inkquirer/),
+[InkWhisky](https://ernster.dev/InkWhisky/),
 [Luminarium](https://ernster.dev/Luminarium/),
 [Scribarium](https://ernster.dev/Scribarium/) and
 [WildFolio](https://ernster.dev/WildFolio/). It shows what each one is and links to its site.
