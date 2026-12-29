@@ -16,22 +16,22 @@
     }
   ],
   "apps": [
-    {"id": "anatomica", "repository": "oernster/Anatomica", "line": "A portrait of the human body"},
-    {"id": "chronarium", "repository": "oernster/Chronarium", "line": "A museum of timekeeping"},
-    {"id": "curiovault", "repository": "oernster/CurioVault", "line": "An illustrated encyclopaedia"},
+    {"id": "anatomica", "repository": "oernster/Anatomica", "line": "A portrait of the human body", "grows": true},
+    {"id": "chronarium", "repository": "oernster/Chronarium", "line": "A museum of timekeeping", "grows": true},
+    {"id": "curiovault", "repository": "oernster/CurioVault", "line": "An illustrated encyclopaedia", "grows": true},
     {"id": "inkboard", "repository": "oernster/InkBoard", "line": "A dashboard", "needsPlace": true},
-    {"id": "inkbrew", "repository": "oernster/InkBrew", "line": "A companion to coffee"},
-    {"id": "inkcacao", "repository": "oernster/InkCacao", "line": "A journey through chocolate"},
-    {"id": "inkcosmos", "repository": "oernster/InkCosmos", "line": "A tour of the universe"},
-    {"id": "inkepoch", "repository": "oernster/InkEpoch", "line": "A historical atlas"},
+    {"id": "inkbrew", "repository": "oernster/InkBrew", "line": "A companion to coffee", "grows": true},
+    {"id": "inkcacao", "repository": "oernster/InkCacao", "line": "A journey through chocolate", "grows": true},
+    {"id": "inkcosmos", "repository": "oernster/InkCosmos", "line": "A tour of the universe", "grows": true},
+    {"id": "inkepoch", "repository": "oernster/InkEpoch", "line": "A historical atlas", "grows": true},
     {"id": "inkfour", "repository": "oernster/InkFour", "line": "A four in a row companion"},
-    {"id": "inkfromage", "repository": "oernster/InkFromage", "line": "A cheese lover's companion"},
-    {"id": "inkfudge", "repository": "oernster/InkFudge", "line": "A primer on confectionery"},
-    {"id": "inkgem", "repository": "oernster/InkGem", "line": "A cabinet of gemstones"},
-    {"id": "inkmatter", "repository": "oernster/InkMatter", "line": "A handbook of matter"},
+    {"id": "inkfromage", "repository": "oernster/InkFromage", "line": "A cheese lover's companion", "grows": true},
+    {"id": "inkfudge", "repository": "oernster/InkFudge", "line": "A primer on confectionery", "grows": true},
+    {"id": "inkgem", "repository": "oernster/InkGem", "line": "A cabinet of gemstones", "grows": true},
+    {"id": "inkmatter", "repository": "oernster/InkMatter", "line": "A handbook of matter", "grows": true},
     {"id": "inkquirer", "repository": "oernster/Inkquirer", "line": "A newspaper"},
-    {"id": "luminarium", "repository": "oernster/Luminarium", "line": "A gallery of light"},
-    {"id": "scribarium", "repository": "oernster/Scribarium", "line": "The story of writing instruments"},
-    {"id": "wildfolio", "repository": "oernster/WildFolio", "line": "A nature field guide"}
+    {"id": "luminarium", "repository": "oernster/Luminarium", "line": "A gallery of light", "grows": true},
+    {"id": "scribarium", "repository": "oernster/Scribarium", "line": "The story of writing instruments", "grows": true},
+    {"id": "wildfolio", "repository": "oernster/WildFolio", "line": "A nature field guide", "grows": true}
   ]
 }
