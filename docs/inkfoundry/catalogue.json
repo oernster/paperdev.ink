@@ -1,12 +1,12 @@
 {
   "format": 1,
   "inkFoundry": {
-    "version": "1.8.0",
-    "page": "https://github.com/oernster/InkFoundry/releases/tag/v1.8.0",
+    "version": "1.9.0",
+    "page": "https://github.com/oernster/InkFoundry/releases/tag/v1.9.0",
     "program": {
-      "url": "https://github.com/oernster/InkFoundry/releases/download/v1.8.0/InkFoundry.exe",
-      "sha256": "8db457855ab01f6db943569866763c9acbe63cbedf7a5119cae29df3deaa67f4",
-      "size": 16339968
+      "url": "https://github.com/oernster/InkFoundry/releases/download/v1.9.0/InkFoundry.exe",
+      "sha256": "acc9007512d09f890cd8d52f625d8f7dccd403f6d051249c283c1e19a9e5ea8c",
+      "size": 16340480
     }
   },
   "preparation": [
