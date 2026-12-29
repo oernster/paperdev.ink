@@ -38,7 +38,8 @@
         "sha256": "265c2f7efe2566165fea33c18f556d1e5b1a5e16b26d803b2caad62dcd27985d",
         "size": 62317084
       },
-      "room": 71088367
+      "room": 71088367,
+      "grows": true
     },
     {
       "id": "chronarium",
@@ -51,7 +52,8 @@
         "sha256": "40f13d2690829176a28aee1daf4e854d9db22be7d40f4a6876c9798208432676",
         "size": 43532856
       },
-      "room": 53373166
+      "room": 53373166,
+      "grows": true
     },
     {
       "id": "curiovault",
@@ -64,7 +66,8 @@
         "sha256": "37726a885cbf604d8faa00cc1173e01be6ecc7ee7e19c337113832518e377b1c",
         "size": 11664955
       },
-      "room": 17609170
+      "room": 17609170,
+      "grows": true
     },
     {
       "id": "inkboard",
@@ -91,7 +94,8 @@
         "sha256": "bbc977cb7560f78c7c11981f1dd0617a68caf187ee7326da0da63b752b1da8b5",
         "size": 44454000
       },
-      "room": 53183291
+      "room": 53183291,
+      "grows": true
     },
     {
       "id": "inkcacao",
@@ -104,7 +108,8 @@
         "sha256": "c554d0bfe176c5cd2c3ccd54db99473c5f83a6bcc043300e10530fe6923cd7b3",
         "size": 41806216
       },
-      "room": 50493027
+      "room": 50493027,
+      "grows": true
     },
     {
       "id": "inkcosmos",
@@ -117,7 +122,8 @@
         "sha256": "80d53ef2458b318b9daf7a84cacfb37a9bda452c53c01ab4096c2abd81707725",
         "size": 123299537
       },
-      "room": 130616927
+      "room": 130616927,
+      "grows": true
     },
     {
       "id": "inkepoch",
@@ -130,7 +136,8 @@
         "sha256": "f3c6da05bd7cc7eeadbe0dca074e1930660bc80fe9b033529e1924f7f2ee9de0",
         "size": 32247969
       },
-      "room": 38065351
+      "room": 38065351,
+      "grows": true
     },
     {
       "id": "inkfour",
@@ -156,7 +163,8 @@
         "sha256": "fb3aebb7ed9517c1b42ec50bc0856e2bb633b19609b1acc511fa6dd32dfe6cde",
         "size": 62080256
       },
-      "room": 71955541
+      "room": 71955541,
+      "grows": true
     },
     {
       "id": "inkfudge",
@@ -169,7 +177,8 @@
         "sha256": "da7c3fb98653c51c610cf5e317e285ff34e77cd02e4cd9fd0af807ef2d7ffc4e",
         "size": 33461701
       },
-      "room": 41528282
+      "room": 41528282,
+      "grows": true
     },
     {
       "id": "inkgem",
@@ -182,7 +191,8 @@
         "sha256": "ea2a39a5b52c280147d8655cb43b1b306a779a88998dfe3afed8cecd074d5315",
         "size": 40367037
       },
-      "room": 51654447
+      "room": 51654447,
+      "grows": true
     },
     {
       "id": "inkmatter",
@@ -195,7 +205,8 @@
         "sha256": "6ff3cecdc1c52789a01c7cfacdcbc9f55b5050af32cb700f9a96c102f9872d19",
         "size": 7576440
       },
-      "room": 16264260
+      "room": 16264260,
+      "grows": true
     },
     {
       "id": "inkquirer",
@@ -221,7 +232,8 @@
         "sha256": "48684c0a1cc05222755f9bc53dabf6f84de7f5a71ce843f47281c7a5f79eff65",
         "size": 36881194
       },
-      "room": 46617331
+      "room": 46617331,
+      "grows": true
     },
     {
       "id": "scribarium",
@@ -234,7 +246,8 @@
         "sha256": "416e9d36b2a54b27f9c9db5536b04ca459e4361a554d37b3b94a23a8fef1600b",
         "size": 30962576
       },
-      "room": 39903141
+      "room": 39903141,
+      "grows": true
     },
     {
       "id": "wildfolio",
@@ -247,7 +260,8 @@
         "sha256": "df27bab4549471698471c51d65cc4aab298450e247afb0fbaf239163345d76fc",
         "size": 56926728
       },
-      "room": 63623189
+      "room": 63623189,
+      "grows": true
     }
   ]
 }
