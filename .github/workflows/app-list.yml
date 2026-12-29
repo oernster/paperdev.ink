@@ -1,7 +1,8 @@
 name: Write the list of apps
 
 # InkFoundry reads docs/inkfoundry/catalogue.json. This writes it again when a release of an app
-# or of InkFoundry has changed. A look that finds nothing new downloads no package.
+# or of InkFoundry has changed. A look that finds nothing new downloads no package. A release that
+# lacks its file holds up nothing: the list is served first, then the job fails and names it.
 
 on:
   schedule:
@@ -25,6 +26,7 @@ concurrency:
 env:
   LIST: docs/inkfoundry/catalogue.json
   SERVED: https://paperdev.ink/inkfoundry/catalogue.json
+  OWED: ${{ github.workspace }}/owed.txt
   GH_TOKEN: ${{ github.token }}
 
 jobs:
@@ -64,7 +66,7 @@ jobs:
         working-directory: InkFoundry
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: go run ./cmd/catalogue -sources ../site/inkfoundry/sources.json -out "../site/$LIST"
+        run: go run ./cmd/catalogue -sources ../site/inkfoundry/sources.json -out "../site/$LIST" -owed "$OWED"
 
       - name: Commit it if it changed
         run: |
@@ -98,4 +100,18 @@ jobs:
             sleep 10
           done
           echo "::error::The site was not built from the newest list."
+          exit 1
+
+      - name: Every release has its file
+        if: ${{ !cancelled() }}
+        run: |
+          if [ ! -e "$OWED" ]; then
+            echo "The releases were not read."
+            exit 0
+          fi
+          if [ ! -s "$OWED" ]; then
+            echo "None is missing."
+            exit 0
+          fi
+          sed 's/^/::error::/' "$OWED"
           exit 1

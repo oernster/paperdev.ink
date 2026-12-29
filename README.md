@@ -22,7 +22,8 @@ It also serves the list of apps that [InkFoundry](https://ernster.dev/InkFoundry
 `docs/inkfoundry/catalogue.json`. That file is written, never edited. A GitHub job
 (`.github/workflows/app-list.yml`) looks at the releases twice an hour and writes it again when one has changed. It
 commits here by itself, so pull before you push. An app in `sources.json` without a published package is left out until
-it has one; one already listed keeps its version.
+it has one; one already listed keeps its version. The list is served all the same, then the job fails and names each
+release without its file.
 
 The job can be started at once from the Actions page of this repository. The same can be done by hand from the
 InkFoundry repository beside this one:
